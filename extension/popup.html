@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Transit</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <img class="logo" src="icons/icon48.png" alt="" />
+        <div class="title">
+          <strong>Transit</strong>
+          <span id="state">Off</span>
+        </div>
+      </div>
+      <label class="switch" title="Capture completed Chrome downloads">
+        <input id="enabled" type="checkbox" />
+        <span></span>
+      </label>
+    </header>
+
+    <div id="hostWarning" class="banner hidden">
+      <span>Transit app not connected.</span>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <main>
+      <div class="section-head">
+        <span>Staged files</span>
+        <span id="count" class="count"></span>
+      </div>
+      <ul id="list" class="list"></ul>
+      <div id="empty" class="empty hidden">
+        <p>No files staged yet.</p>
+        <p class="muted">Turn on capture, then download something.</p>
+      </div>
+    </main>
+  </body>
+  <script src="popup.js"></script>
+</html>

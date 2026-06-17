@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Build artifacts
+build/
+
+# Swift / Xcode
+.build/
+*.swiftpm
+DerivedData/
+*.xcuserstate
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local tooling
+.claude/settings.local.json
